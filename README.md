@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.gif" alt="Zakhar Garmash — indie games & apps" width="100%"></p>
+
 ### Hi, I'm Zakhar 👋
 
 Indie games/apps developer. I design and build my own games and apps end to end — from the first sketch and icon to the store listing.
@@ -15,6 +17,12 @@ No ads, no dark patterns: calm, carefully polished apps that respect people's ti
 | **Naizust** (Наизусть) | Flashcards in the spirit of Quizlet: FSRS, reverse cards, import, TTS, backups. | In development |
 | **[SavedSync](https://github.com/zakhargarmash/savedsync)** (Перекидка) | Open-source Windows app that syncs Telegram Saved Messages with folders on your PC — files go phone ↔ PC over mobile data. | Open source, in test |
 
+### Latest from my devlog
+
+<!-- NEWS:START -->
+- [Настало время щитпоста](https://zakhargarmash.com/news/fd4be870-221e-43b1-ab3b-66dbd772c073) · 2026-12-05
+<!-- NEWS:END -->
+
 ### Stack
 
 Kotlin · Flutter / Dart · JavaScript · Cloudflare Workers + D1 · TDLib
@@ -22,3 +30,8 @@ Kotlin · Flutter / Dart · JavaScript · Cloudflare Workers + D1 · TDLib
 ### How I work
 
 I do product, UI design and code myself, and I build a lot of it together with AI coding agents.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zakhargarmash/zakhargarmash/output/snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/zakhargarmash/zakhargarmash/output/snake.svg">
+</picture>
