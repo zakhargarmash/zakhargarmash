@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.gif" alt="Zakhar Garmash — indie games & apps" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="LOVE. Let me tell you how much I have come to love shitpost. If i had something smart to say, i would not write it here, would i?" width="100%"></p>
 
 ### Hi, I'm Zakhar 👋
 
