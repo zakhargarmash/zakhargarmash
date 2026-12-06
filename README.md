@@ -13,7 +13,7 @@ No ads, no dark patterns: calm, carefully polished apps that respect people's ti
 | **Dalshe** (Дальше) | Learning English words and grammar with sentence cards and FSRS spaced repetition. Built on published learning research. | In development |
 | **Potihonku** (Потихоньку) | A calm task list with themes, Kanban, Eisenhower matrix, planner and home-screen widgets. | Final polish |
 | **Naizust** (Наизусть) | Flashcards in the spirit of Quizlet: FSRS, reverse cards, import, TTS, backups. | In development |
-| **Perekidka** (Перекидка) | Open-source Windows app that syncs Telegram Saved Messages with folders on your PC — files go phone ↔ PC over mobile data. | In development, will be open-sourced here |
+| **[SavedSync](https://github.com/zakhargarmash/savedsync)** (Перекидка) | Open-source Windows app that syncs Telegram Saved Messages with folders on your PC — files go phone ↔ PC over mobile data. | Open source, v0.1 |
 
 ### Stack
 
