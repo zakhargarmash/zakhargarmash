@@ -16,6 +16,8 @@ No ads, no dark patterns: calm, carefully polished apps that respect people's ti
 | **Potihonku** (Потихоньку) | A calm task list with themes, Kanban, Eisenhower matrix, planner and home-screen widgets. | Final polish |
 | **Naizust** (Наизусть) | Flashcards in the spirit of Quizlet: FSRS, reverse cards, import, TTS, backups. | In development |
 | **[SavedSync](https://github.com/zakhargarmash/savedsync)** (Перекидка) | Open-source Windows app that syncs Telegram Saved Messages with folders on your PC — files go phone ↔ PC over mobile data. | Open source, in test |
+| **[Crosspost](https://github.com/zakhargarmash/crosspost)** | Write a post once — it goes to Telegram, Instagram, Threads, Facebook, X and VK. Queue, stats, best time to post, one inbox for comments. Self-hosted on the Cloudflare free tier. | Open source |
+| **[Storeship](https://github.com/zakhargarmash/storeship)** | One button ships a new app version to Google Play, App Store, RuStore, AppGallery and Galaxy Store: GitHub Actions builds, a Cloudflare Worker uploads, watches the review and reports to Telegram. | Open source |
 
 ### Latest from my devlog
 
