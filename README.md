@@ -1,9 +1,9 @@
 ### Hi, I'm Zakhar 👋
 
-Indie Android developer. I design and build my own apps end to end — from the first sketch and icon to the store listing.
+Indie games/apps developer. I design and build my own games and apps end to end — from the first sketch and icon to the store listing.
 No ads, no dark patterns: calm, carefully polished apps that respect people's time.
 
-🌐 **Site:** [zakhar.garmash.workers.dev](https://zakhar.garmash.workers.dev/) · ✈️ **Telegram:** [@zakhargarmash](https://t.me/zakhargarmash)
+🌐 **Site:** [zakhargarmash.com](https://zakhargarmash.com) · ✈️ **Telegram:** [@zakhargarmash](https://t.me/zakhargarmash)
 
 ### What I'm building
 
